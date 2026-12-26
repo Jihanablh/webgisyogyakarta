@@ -5,9 +5,11 @@
     maxZoom: 18,
     maxBounds: [[-8.6, 109.2], [-7.1, 111.8]],
     maxBoundsViscosity: 0.5,
-    tileUrl: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
-    lightTileUrl: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
-    tileAttribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
+    tileUrl: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    lightTileUrl: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    /** Kelas CSS yang menggelapkan peta OpenStreetMap (lihat css/components.css). */
+    darkTileClass: 'peta-gelap',
+    tileAttribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     /** Isi dengan 11 karakter ID video YouTube (embed). Kosong = hanya audio lokal + fallback sintesis. */
     bgmYoutubeVideoId: 'l2mI4vL95kU',
 };

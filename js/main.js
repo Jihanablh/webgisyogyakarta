@@ -208,6 +208,7 @@ async function init() {
     // -- Basemap + zoom (single stack, top-right) -----------------------------
     const basemaps = {
         dark: L.tileLayer(CONFIG.tileUrl, {
+            className: CONFIG.darkTileClass,
             attribution: CONFIG.tileAttribution,
             maxZoom: 19,
             keepBuffer: 4,
@@ -221,7 +222,7 @@ async function init() {
             updateWhenIdle: false,
             updateWhenZooming: false
         }),
-        osm: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        osm: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             attribution: '\u00a9 OpenStreetMap contributors',
             maxZoom: 19
         }),

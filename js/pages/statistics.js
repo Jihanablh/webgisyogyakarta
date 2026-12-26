@@ -435,6 +435,7 @@ async function initHeatmap() {
         renderer: L.canvas()
     });
     L.tileLayer(CONFIG.tileUrl, {
+        className: CONFIG.darkTileClass,
         attribution: CONFIG.tileAttribution,
         maxZoom: 19,
         keepBuffer: 4,

@@ -269,6 +269,7 @@
   color: #a8a49b !important;
   margin: 12px 16px !important;
 }
+.peta-gelap { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); }
 .leaflet-control-attribution {
   background: rgba(10,15,30,0.75) !important;
   color: #6b6860 !important;

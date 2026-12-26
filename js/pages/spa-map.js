@@ -9,7 +9,7 @@ let _activeMapContext = null;
 const TILESETS = {
     dark: {
         url: CONFIG.tileUrl,
-        options: { attribution: CONFIG.tileAttribution, maxZoom: 19 }
+        options: { className: CONFIG.darkTileClass, attribution: CONFIG.tileAttribution, maxZoom: 19 }
     },
     satellite: {
         url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',

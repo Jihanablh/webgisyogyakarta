@@ -322,7 +322,7 @@ async function hydrateDashboardMap() {
     }
     _dashboardMap = L.map(el, {
         zoomControl: false,
-        attributionControl: false,
+        attributionControl: true,
         dragging: false,
         scrollWheelZoom: false,
         doubleClickZoom: false,
@@ -331,7 +331,7 @@ async function hydrateDashboardMap() {
         maxBounds: [[-8.6, 109.2], [-7.1, 111.8]],
         maxBoundsViscosity: 1
     }).setView([-7.85, 110.37], 9);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', { maxZoom: 19 }).addTo(_dashboardMap);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { className: 'peta-gelap', attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19 }).addTo(_dashboardMap);
     try {
         const res = await fetch('qgis/jumlah_dampak_bencana_diy_2025_per_kabupaten.geojson');
         const data = await res.json();
